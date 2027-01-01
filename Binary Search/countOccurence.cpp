@@ -1,7 +1,7 @@
 #include<bits/stdc++.h>
 using namespace std;
 
-//Using bound
+//Using lower and upper bound
 pair<int, int> firstLastOccurence(vector<int>& arr, int n, int x) {
     int lb = lower_bound(arr.begin(), arr.end(), x) - arr.begin();
     int ub = upper_bound(arr.begin(), arr.end(), x) - arr.begin();
@@ -14,7 +14,7 @@ int countOccur(vector<int>& arr, int n, int x) {
     return ans.second - ans.first + 1;
 }
 
-//Using binary search
+//Using simple binary search
 int firstOccur(vector<int>& arr, int n, int x) {
     int low = 0, high = n - 1, first = -1;
     while(low <= high) {

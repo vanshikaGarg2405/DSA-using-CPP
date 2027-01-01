@@ -1,7 +1,7 @@
 #include<bits/stdc++.h>
 using namespace std;
 
-//Using bound
+//Using lower and upper bound
 pair<int, int> firstLastOccurence(vector<int>& arr, int n, int x) {
     int lb = lower_bound(arr.begin(), arr.end(), x) - arr.begin();
     int ub = upper_bound(arr.begin(), arr.end(), x) - arr.begin();
